@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: gifsicle
-  version: "1.99"
+  version: "1.100"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://github.com/kohler/gifsicle/archive/v${{ version }}.tar.gz
-  sha256: fc5d29e3db71f7d416cd47d889e1739c3bae0bcc32f8afbb1ce78f286e87618c
+  sha256: ba8ca1ca01c1b3adf39457f612f7972971debfb86c038d92db316e106833185c
 
 build:
-  number: 1
+  number: 0
   skip: win
 
 requirements:
